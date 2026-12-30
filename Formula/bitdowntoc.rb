@@ -1,8 +1,8 @@
 class Bitdowntoc < Formula
   desc "Markdown Table Of Content (TOC) generator"
   homepage "https://derlin.github.io/bitdowntoc"
-  url "https://github.com/derlin/bitdowntoc/releases/download/v2.3.1/bitdowntoc-jvm-2.3.1.jar"
-  sha256 "b37313503d613f51be18e80e3056802e237268fcdd9f6c5f07b198affb718144"
+  url "https://github.com/derlin/bitdowntoc/releases/download/v2.3.2/bitdowntoc-jvm-2.3.2.jar"
+  sha256 "4914fe408ecf60d0ce472d8b2844cdc95aab529567d659bcb04b9a929d4f3cb4"
   license "Apache-2.0"
 
   depends_on "openjdk"
